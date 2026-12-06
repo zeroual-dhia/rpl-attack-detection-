@@ -1,0 +1,11 @@
+# Data is not redistributed (see README)
+data/*
+!data/.gitkeep
+# Generated artefacts
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+.venv/

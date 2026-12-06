@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+xgboost
+lightgbm
+catboost
+matplotlib
+seaborn
+shap
+joblib
+jupyter
